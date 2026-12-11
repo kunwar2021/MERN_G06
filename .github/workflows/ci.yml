@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify:
-    name: Node.js & JavaScript Validation
+    name: Repository Integrity & Node.js Checks
     runs-on: ubuntu-latest
 
     steps:
@@ -22,10 +22,11 @@ jobs:
 
       - name: Validate JavaScript syntax across assignments
         run: |
+          node --check tests/verify_repo.js
           node --check Assignments/NodeAssignment/app.js
           node --check Assignments/Assignment-2/assignment.js
           node --check Assignments/Assignment-3/script.js
           node --check Assignments/Assignment-6/script.js
 
-      - name: Run NodeAssignment file reader
-        run: node Assignments/NodeAssignment/app.js
+      - name: Run repository integrity & Node.js verification suite
+        run: npm run verify

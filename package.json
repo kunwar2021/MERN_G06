@@ -1,0 +1,10 @@
+{
+  "name": "mern-g06-lab",
+  "version": "1.0.0",
+  "description": "Full-Stack Web Engineering Lab covering HTML5, CSS3, ES6+ JavaScript, Async/Await, Fetch REST, Node.js FS, and React + Axios.",
+  "scripts": {
+    "demo:node": "node Assignments/NodeAssignment/app.js",
+    "verify": "node tests/verify_repo.js"
+  },
+  "license": "MIT"
+}
