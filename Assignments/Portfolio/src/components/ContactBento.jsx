@@ -1,34 +1,15 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
-import { Check, Copy, Mail, Send } from 'lucide-react';
+import { Check, Copy, Send } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 const COPY_ITEMS = [
-  { key: 'email', label: 'Personal Email', display: PROFILE.email, copyValue: PROFILE.email },
-  {
-    key: 'uniEmail',
-    label: 'University Email',
-    display: PROFILE.universityEmail,
-    copyValue: PROFILE.universityEmail,
-  },
+  { key: 'email', label: 'Email', display: PROFILE.email, copyValue: PROFILE.email },
   { key: 'phone', label: 'Phone', display: PROFILE.phone, copyValue: PROFILE.phone },
   { key: 'github', label: 'GitHub', display: PROFILE.githubDisplay, copyValue: PROFILE.githubUrl },
 ];
 
 const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${encodeURIComponent(PROFILE.email)}`;
-
-function buildMailtoHref({ name, email, message }) {
-  const senderName = name.trim() || 'Portfolio Visitor';
-  const senderEmail = email.trim() || 'Not provided';
-  const note = message.trim() || '';
-  const subject = encodeURIComponent(`Portfolio Inquiry from ${senderName}`);
-  const body = encodeURIComponent(
-    `Name: ${senderName}\nReply-To: ${senderEmail}\n\nMessage:\n${note}`
-  );
-  return `mailto:${PROFILE.email}?cc=${encodeURIComponent(
-    PROFILE.universityEmail
-  )}&subject=${subject}&body=${body}`;
-}
 
 export default function ContactBento({ onShowToast }) {
   const [copiedKey, setCopiedKey] = useState('');
@@ -102,34 +83,30 @@ export default function ContactBento({ onShowToast }) {
       if (delivered) {
         setFormData({ name: '', email: '', message: '' });
         setErrorField('');
-        onShowToast(
-          'Message emailed',
-          `Sent to ${PROFILE.email} & ${PROFILE.universityEmail}.`,
-          false
-        );
+        onShowToast('Message sent', 'Thanks for reaching out — I will get back to you soon.', false);
       } else if (needsActivation) {
         onShowToast(
-          'One-time inbox activation needed',
-          `Open ${PROFILE.email} to confirm FormSubmit, or click Open in Email App.`,
-          false
+          'Activation needed',
+          `Check ${PROFILE.email} once to activate direct form emails.`,
+          true
         );
       } else {
-        throw new Error(payload?.message || 'Unable to deliver via FormSubmit');
+        onShowToast(
+          'Could not send message',
+          payload?.message || 'Please try again in a moment.',
+          true
+        );
       }
     } catch {
-      const mailtoHref = buildMailtoHref({ name, email, message });
-      window.location.href = mailtoHref;
       onShowToast(
-        'Opening your email app',
-        `Prepared draft to ${PROFILE.email} & ${PROFILE.universityEmail}.`,
-        false
+        'Network error',
+        'Unable to reach the mail relay right now. Please try again.',
+        true
       );
     } finally {
       setSending(false);
     }
   };
-
-  const mailtoUrl = buildMailtoHref(formData);
 
   return (
     <section id="contact" style={{ scrollMarginTop: '96px' }}>
@@ -157,7 +134,7 @@ export default function ContactBento({ onShowToast }) {
                   </div>
                   <div
                     style={{
-                      fontSize: '14.5px',
+                      fontSize: '15px',
                       color: 'var(--text-primary)',
                       marginTop: '2px',
                       overflow: 'hidden',
@@ -248,47 +225,18 @@ export default function ContactBento({ onShowToast }) {
             />
           </div>
 
-          <div
-            style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: '12px',
-            }}
-          >
-            <span
-              style={{
-                fontFamily: 'var(--font-mono)',
-                fontSize: '11px',
-                color: 'var(--text-muted)',
-              }}
+          <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <motion.button
+              type="submit"
+              id="submitMsgBtn"
+              className="btn-editorial-primary"
+              disabled={sending}
+              whileHover={{ y: -1 }}
+              whileTap={{ scale: 0.97 }}
             >
-              Sends to {PROFILE.email} &amp; {PROFILE.universityEmail}
-            </span>
-
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-              <a
-                href={mailtoUrl}
-                className="btn-editorial-secondary"
-                style={{ padding: '10px 14px', fontSize: '13px' }}
-              >
-                <Mail size={14} className="text-accent" />
-                <span>Open in Email App</span>
-              </a>
-
-              <motion.button
-                type="submit"
-                id="submitMsgBtn"
-                className="btn-editorial-primary"
-                disabled={sending}
-                whileHover={{ y: -1 }}
-                whileTap={{ scale: 0.97 }}
-              >
-                <span>{sending ? 'Sending...' : 'Send Message'}</span>
-                <Send size={14} />
-              </motion.button>
-            </div>
+              <span>{sending ? 'Sending...' : 'Send Message'}</span>
+              <Send size={14} />
+            </motion.button>
           </div>
         </form>
       </div>

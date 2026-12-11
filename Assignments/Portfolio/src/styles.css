@@ -1277,11 +1277,11 @@ html.dark .spotlight-card::before {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
 }
 
 .copy-card {
-  padding: 12px 16px;
+  padding: 18px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
