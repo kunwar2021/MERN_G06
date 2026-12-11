@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <!-- Minimalist Verification Shield & Lens Icon -->
+  <g transform="translate(22, 24)">
+    <rect x="0" y="0" width="96" height="96" rx="24" fill="#1e293b"/>
+    <circle cx="44" cy="44" r="22" fill="none" stroke="#ea580c" stroke-width="5"/>
+    <line x1="60" y1="60" x2="76" y2="76" stroke="#ea580c" stroke-width="6" stroke-linecap="round"/>
+    <path d="M35 44 L41 50 L54 37" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Crisp Editorial Wordmark -->
+  <text x="136" y="72" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="33" font-weight="800" fill="#1e293b" letter-spacing="-0.5">TRUTH<tspan fill="#c2410c">LENS</tspan></text>
+  <text x="138" y="106" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#475569" letter-spacing="0.3">NLP Fake News Classifier</text>
+</svg>

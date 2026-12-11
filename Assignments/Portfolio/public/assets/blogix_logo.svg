@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <!-- Minimalist Editorial Fountain Nib & Page Icon -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="96" height="96" rx="24" fill="#0f766e"/>
+    <path d="M30 28 L66 28 C70 28 72 30 72 34 L72 64 C72 68 70 70 66 70 L30 70 C26 70 24 68 24 64 L24 34 C24 30 26 28 30 28 Z" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <line x1="34" y1="42" x2="62" y2="42" stroke="#99f6e4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="34" y1="54" x2="54" y2="54" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="62" cy="54" r="4" fill="#fb923c"/>
+  </g>
+  <!-- Crisp Editorial Wordmark -->
+  <text x="138" y="74" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="40" font-weight="800" fill="#1e293b" letter-spacing="-0.5">BLOG<tspan fill="#0f766e">IX</tspan></text>
+  <text x="140" y="108" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15.5" font-weight="600" fill="#475569" letter-spacing="0.3">Django MTV &amp; RBAC Platform</text>
+</svg>

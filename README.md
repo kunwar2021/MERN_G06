@@ -90,6 +90,7 @@ flowchart LR
 | **07** | [`NodeAssignment/`](./Assignments/NodeAssignment) | **Node.js File System Reader** — Built-in `fs.readFile` &amp; `path` metadata inspection | `app.js`, `data/student.txt` |
 | **08** | [`React_Assignment1/`](./Assignments/React_Assignment1) | **Student Directory App** — React `useState` hook, reusable `StudentCard` props, dynamic rendering | `App.jsx`, `StudentCard.jsx`, `main.jsx` |
 | **09** | [`React_Assignment2/`](./Assignments/React_Assignment2) | **Axios Products Dashboard** — React state paired with Axios HTTP requests (`jsonplaceholder.typicode.com`) | `App.jsx`, `App.css`, `main.jsx` |
+| **10** | [`Portfolio/`](./Assignments/Portfolio) | **Developer &amp; AI/ML Portfolio** — React 19 + Vite SPA with Motion animations, interactive snapshots, &amp; dual-email contact form | `src/App.jsx`, `src/components/`, `package.json` |
 
 ---
 
@@ -124,6 +125,7 @@ MERN_G06/
 │   ├── Assignment-5/            # Async/Await — Exam Result System
 │   ├── Assignment-6/            # Fetch API — Product CRUD
 │   ├── NodeAssignment/          # Node.js fs & path File Reader
+│   ├── Portfolio/               # React 19 + Vite + Motion Personal Portfolio
 │   ├── React_Assignment1/       # React useState & Component Props
 │   └── React_Assignment2/       # React + Axios REST Integration
 ├── tests/
@@ -159,6 +161,15 @@ cd my-app
 npm install
 npm install axios   # Needed for React_Assignment2
 npm run dev
+```
+
+### 4. Personal Portfolio App (`Assignments/Portfolio`)
+
+```bash
+cd Assignments/Portfolio
+npm install
+npm run dev
+# Opens on http://localhost:5500
 ```
 
 ---

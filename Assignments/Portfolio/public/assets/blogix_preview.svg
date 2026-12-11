@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <defs>
+    <linearGradient id="blBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09111e"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#blBg)"/>
+  <!-- App Shell -->
+  <rect x="36" y="28" width="568" height="264" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="36" y="28" width="568" height="44" rx="14" fill="#111827"/>
+  <text x="60" y="55" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#10b981">Blogix</text>
+  <text x="122" y="55" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">Django MTV • PostgreSQL • RBAC</text>
+  <rect x="504" y="39" width="80" height="22" rx="11" fill="#065f46"/>
+  <text x="544" y="54" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#6ee7b7">AUTH OK</text>
+
+  <!-- Post cards -->
+  <rect x="56" y="90" width="332" height="84" rx="10" fill="#1e293b" stroke="#334155"/>
+  <rect x="72" y="104" width="84" height="18" rx="9" fill="#065f46"/>
+  <text x="114" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#6ee7b7">CRUD + ORM</text>
+  <text x="72" y="142" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Multi-User Publishing Engine</text>
+  <text x="72" y="160" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#94a3b8">Posts, categories, pagination &amp; full-text search</text>
+
+  <rect x="56" y="188" width="332" height="84" rx="10" fill="#1e293b" stroke="#334155"/>
+  <rect x="72" y="202" width="112" height="18" rx="9" fill="#1e3a8a"/>
+  <text x="128" y="214" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#93c5fd">THREADED REPLIES</text>
+  <text x="72" y="240" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Role-Based Access Control</text>
+  <text x="72" y="258" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#94a3b8">Hashed passwords &amp; tuned relational queries</text>
+
+  <!-- Sidebar stats -->
+  <rect x="406" y="90" width="178" height="182" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="424" y="116" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">ARCHITECTURE</text>
+  <text x="424" y="144" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Model (ORM)</text>
+  <text x="424" y="168" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• Template (BS5)</text>
+  <text x="424" y="192" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• View (CRUD)</text>
+  <text x="424" y="216" font-family="Consolas, monospace" font-size="11.5" fill="#cbd5e1">• SQLite / PGSQL</text>
+  <rect x="424" y="232" width="142" height="26" rx="6" fill="#064e3b" stroke="#10b981"/>
+  <text x="495" y="249" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#a7f3d0">Django Python</text>
+</svg>

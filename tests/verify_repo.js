@@ -21,6 +21,11 @@ const requiredFiles = [
   'Assignments/React_Assignment1/App.jsx',
   'Assignments/React_Assignment1/StudentCard.jsx',
   'Assignments/React_Assignment2/App.jsx',
+  'Assignments/Portfolio/package.json',
+  'Assignments/Portfolio/index.html',
+  'Assignments/Portfolio/src/App.jsx',
+  'Assignments/Portfolio/src/components/Preloader.jsx',
+  'Assignments/Portfolio/src/components/ContactBento.jsx',
   'docs/mern-g06-banner.svg',
   'docs/mern-g06-showcase.svg',
   'README.md'

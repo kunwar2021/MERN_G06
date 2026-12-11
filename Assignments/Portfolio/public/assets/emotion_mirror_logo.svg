@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <!-- Minimalist Camera/Mirror Aperture Icon -->
+  <g transform="translate(22, 24)">
+    <rect x="0" y="0" width="96" height="96" rx="24" fill="#c2410c"/>
+    <circle cx="48" cy="48" r="28" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="38" cy="43" r="4" fill="#ffffff"/>
+    <circle cx="58" cy="43" r="4" fill="#ffffff"/>
+    <path d="M36 56 Q48 67 60 56" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M16 24 L26 24 M16 24 L16 34 M80 24 L70 24 M80 24 L80 34" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Crisp Editorial Wordmark -->
+  <text x="136" y="70" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="30" font-weight="800" fill="#1e293b" letter-spacing="-0.5">EMOTION</text>
+  <text x="136" y="99" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#c2410c" letter-spacing="0.5">MIRROR</text>
+  <text x="136" y="122" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="14" font-weight="500" fill="#475569" letter-spacing="0.4">YOLO11 &amp; OpenCV Vision</text>
+</svg>

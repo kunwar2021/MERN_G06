@@ -14,3 +14,4 @@ Progressive lab assignments spanning JavaScript ES6+, DOM validation, Promises, 
 | **07** | [`NodeAssignment/`](./NodeAssignment) | **Node.js File System Reader** (`fs` & `path`) | `app.js`, `data/student.txt` |
 | **08** | [`React_Assignment1/`](./React_Assignment1) | **Student Directory App** (React `useState` & Props) | `App.jsx`, `StudentCard.jsx`, `main.jsx` |
 | **09** | [`React_Assignment2/`](./React_Assignment2) | **Axios Products Dashboard** (React + Axios CRUD) | `App.jsx`, `App.css`, `main.jsx` |
+| **10** | [`Portfolio/`](./Portfolio) | **Personal Portfolio App** (React 19, Vite, Motion, Lucide) | `src/App.jsx`, `src/components/`, `public/` |
