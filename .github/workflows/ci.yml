@@ -1,0 +1,31 @@
+name: MERN_G06 Verification CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify:
+    name: Node.js & JavaScript Validation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate JavaScript syntax across assignments
+        run: |
+          node --check Assignments/NodeAssignment/app.js
+          node --check Assignments/Assignment-2/assignment.js
+          node --check Assignments/Assignment-3/script.js
+          node --check Assignments/Assignment-6/script.js
+
+      - name: Run NodeAssignment file reader
+        run: node Assignments/NodeAssignment/app.js

@@ -1,49 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#1e293b"/>
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172036"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#10b981"/>
       <stop offset="35%" stop-color="#f59e0b"/>
       <stop offset="70%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#84cc16"/>
     </linearGradient>
+    <radialGradient id="glowCyan" cx="20%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="85%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#accent)"/>
-  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
-    <line x1="0" y1="56" x2="1200" y2="56"/><line x1="0" y1="112" x2="1200" y2="112"/>
-    <line x1="0" y1="168" x2="1200" y2="168"/><line x1="0" y1="224" x2="1200" y2="224"/>
-    <line x1="200" y1="0" x2="200" y2="280"/><line x1="400" y1="0" x2="400" y2="280"/>
-    <line x1="600" y1="0" x2="600" y2="280"/><line x1="800" y1="0" x2="800" y2="280"/>
-    <line x1="1000" y1="0" x2="1000" y2="280"/>
+
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glowCyan)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glowGreen)"/>
+  <rect x="0" y="0" width="1280" height="5" rx="2.5" fill="url(#topAccent)"/>
+
+  <g stroke="#1e293b" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="64" x2="1280" y2="64"/>
+    <line x1="0" y1="128" x2="1280" y2="128"/>
+    <line x1="0" y1="192" x2="1280" y2="192"/>
+    <line x1="0" y1="256" x2="1280" y2="256"/>
+    <line x1="160" y1="0" x2="160" y2="320"/>
+    <line x1="320" y1="0" x2="320" y2="320"/>
+    <line x1="480" y1="0" x2="480" y2="320"/>
+    <line x1="640" y1="0" x2="640" y2="320"/>
+    <line x1="800" y1="0" x2="800" y2="320"/>
+    <line x1="960" y1="0" x2="960" y2="320"/>
+    <line x1="1120" y1="0" x2="1120" y2="320"/>
   </g>
-  <circle cx="72" cy="58" r="7" fill="#10b981"/>
-  <circle cx="96" cy="58" r="7" fill="#f59e0b"/>
-  <circle cx="120" cy="58" r="7" fill="#38bdf8"/>
-  <circle cx="144" cy="58" r="7" fill="#84cc16"/>
-  <text x="64" y="132" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="60" font-weight="900" fill="#ffffff" letter-spacing="3">MERN_G06</text>
-  <text x="66" y="174" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#38bdf8" letter-spacing="1.4">FULL-STACK WEB ENGINEERING LAB &amp; ASSIGNMENTS</text>
-  <text x="66" y="212" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15.5" fill="#94a3b8">HTML5 &amp; CSS3  •  JavaScript ES6+  •  Promises &amp; Async/Await  •  Node.js FS  •  React &amp; Axios</text>
 
-  <g transform="translate(825, 56)">
-    <rect width="315" height="168" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
-    <rect x="22" y="24" width="60" height="60" rx="12" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1.5"/>
-    <text x="52" y="63" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#10b981">M</text>
+  <rect x="64" y="42" width="236" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+  <circle cx="84" cy="57" r="5" fill="#10b981"/>
+  <text x="98" y="62" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#cbd5e1" letter-spacing="1.2">GROUP G06  &#8226;  MERN LAB</text>
 
-    <rect x="92" y="24" width="60" height="60" rx="12" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1.5"/>
-    <text x="122" y="63" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f59e0b">E</text>
+  <text x="64" y="148" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="3">MERN_G06</text>
+  <text x="66" y="192" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#38bdf8" letter-spacing="1.2">FULL-STACK WEB ENGINEERING &amp; LAB PORTFOLIO</text>
+  <text x="66" y="228" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" fill="#cbd5e1">HTML5 &amp; CSS3  &#8226;  ES6+ JavaScript  &#8226;  Promises &amp; Async/Await  &#8226;  Node.js FS  &#8226;  React &amp; Axios</text>
 
-    <rect x="162" y="24" width="60" height="60" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
-    <text x="192" y="63" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">R</text>
+  <g transform="translate(838, 52)">
+    <rect width="378" height="216" rx="16" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+    <text x="24" y="34" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1">FULL-STACK ARCHITECTURE</text>
 
-    <rect x="232" y="24" width="60" height="60" rx="12" fill="#84cc16" fill-opacity="0.16" stroke="#84cc16" stroke-width="1.5"/>
-    <text x="262" y="63" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#84cc16">N</text>
+    <rect x="24" y="54" width="74" height="74" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1.5"/>
+    <text x="61" y="99" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="30" font-weight="800" fill="#10b981">M</text>
 
-    <text x="157" y="122" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#cbd5e1">PHASE 01 + 8 LAB ASSIGNMENTS</text>
-    <text x="157" y="144" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#64748b">GROUP G06  •  KUNWAR2021</text>
+    <rect x="108" y="54" width="74" height="74" rx="14" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="145" y="99" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="30" font-weight="800" fill="#f59e0b">E</text>
+
+    <rect x="192" y="54" width="74" height="74" rx="14" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="229" y="99" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="30" font-weight="800" fill="#38bdf8">R</text>
+
+    <rect x="276" y="54" width="74" height="74" rx="14" fill="#84cc16" fill-opacity="0.16" stroke="#84cc16" stroke-width="1.5"/>
+    <text x="313" y="99" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="30" font-weight="800" fill="#84cc16">N</text>
+
+    <rect x="24" y="148" width="160" height="44" rx="8" fill="#111827" stroke="#1e293b"/>
+    <text x="36" y="166" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">PHASE 01 LABS</text>
+    <text x="36" y="182" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#e2e8f0">Day 01 - Day 10</text>
+
+    <rect x="194" y="148" width="156" height="44" rx="8" fill="#111827" stroke="#1e293b"/>
+    <text x="206" y="166" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">ASSIGNMENTS</text>
+    <text x="206" y="182" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38bdf8">8 Practicals</text>
   </g>
 </svg>
